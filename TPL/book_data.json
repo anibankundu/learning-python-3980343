@@ -1,0 +1,38 @@
+[
+    {
+        "author": "F. Scott Fitzgerald",
+        "barcode": 123456789,
+        "copies": 3,
+        "genre": "Fiction",
+        "location": "TRL",
+        "status": "Checked In",
+        "title": "The Great Gatsby"
+    },
+    {
+        "author": "Harper Lee",
+        "barcode": 987654321,
+        "copies": 5,
+        "genre": "Fiction",
+        "location": "TRL",
+        "status": "Checked In",
+        "title": "To Kill a Mockingbird"
+    },
+    {
+        "author": "George Orwell",
+        "barcode": 192837465,
+        "copies": 4,
+        "genre": "Dystopian",
+        "location": "TRL",
+        "status": "Checked In",
+        "title": "1984"
+    },
+    {
+        "author": "Jane Austen",
+        "barcode": 564738291,
+        "copies": 2,
+        "genre": "Romance",
+        "location": "TRL",
+        "status": "Checked In",
+        "title": "Pride and Prejudice"
+    }
+]

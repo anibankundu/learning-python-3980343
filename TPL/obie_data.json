@@ -1,0 +1,12 @@
+{
+    "age": 8,
+    "breed": "Golden Doodle",
+    "fave_treats": [
+        "beef liver",
+        "pumpkin",
+        "bananas"
+    ],
+    "first_name": "Oberon",
+    "nickname": "Obie",
+    "weight": 78
+}
